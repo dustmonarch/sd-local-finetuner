@@ -1,0 +1,16 @@
+# SD Fine-Tune Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web server
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# ML Training (optional — app runs in simulation mode without these)
+# Uncomment to install full training stack:
+# torch>=2.2.0          # PyTorch — install from https://pytorch.org for your platform
+# diffusers>=0.27.0     # Hugging Face diffusers
+# transformers>=4.38.0  # CLIP text encoder
+# accelerate>=0.28.0    # Multi-GPU / mixed precision training
+# safetensors>=0.4.2    # Tensor format (already bundled with diffusers)
+# Pillow>=10.0.0        # Image loading
+# torchvision>=0.17.0   # Image transforms
